@@ -18,7 +18,7 @@ Deployment: AWS(EC2),AWS Amplify
 
 LeetCode: https://leetcode.com/A_AbdAlrazeq/
 
-- 📫 How to reach me: Email:abdalrahman.razeq@outlook.com  LinkedIn:https://www.linkedin.com/in/abd-alrahman-abd-alrazeq/
+- 📫 How to reach me: Email:abdalrahman.razeq@outlook.com  
 
 <!---
 A-AbdAlrazeq/A-AbdAlrazeq is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
