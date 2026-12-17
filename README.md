@@ -80,13 +80,11 @@ content management, role-based permissions and responsive design.
 MongoDB, Redux, JWT and Tailwind CSS.
 
 ---
-
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=A-AbdAlrazeq&bg_color=0D1117&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=A-AbdAlrazeq&bg_color=0D1117&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" />
 </p>
-
 ---
 
 <p align="center">
